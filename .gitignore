@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.netlify/
+.shiplog/
+.env
+.env.*
+*.local
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+CODEX-OUT.md
+test-results/
+playwright-report/
